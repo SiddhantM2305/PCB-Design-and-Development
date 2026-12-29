@@ -166,4 +166,4 @@ University of Mumbai
 ---
 
 **Project:** Custom ESP32-S3 SMD PCB Design and Development  
-**Academic Year:** 2026–27
+**Academic Year:** 2025–26
